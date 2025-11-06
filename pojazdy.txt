@@ -1,0 +1,10 @@
+BMW M3 Niebieski 1230 2020 Sprawny 2 SO12345 Niemcy 7 Tył Benzyna 550 5.0 Automatyczna
+Audi RS3 Czarny 0 2021 Sprawny 1 SK12345 Niemcy 7 4x4 Benzyna 420 3.0 Automatyczna
+Ducati Multistrada Czerwony 0 2021 Sprawny 1 WX12345 Wlochy 6 0.937 Czterosuw Benzyna
+Scania R450 Czarny 810000 2016 Sprawny 2 WR778EG Szwecja 16 15000 6 15.5 480
+Subaru Impreza Niebieski 265000 2006 Sprawny 2 SC12345 Japonia 6 Tył Benzyna 230 2.5 Manualna
+Ford Mustang Czarny 84000 2016 Niesprawny 2 WSK6K76 USA 7 Tył Benzyna 420 5.0 Automatyczna
+Ford Mondeo Srebrny 253000 2008 Niesprawny 3 WPI1234 Niemcy 6 Przód Diesel 175 2.0 Manualna
+Ford Focus Bialy 62000 2014 Niesprawny 1 ERA1234 Niemcy 6 Przód Benzyna 125 1.0 Manualna
+Mercedes A180 Srebrny 250000 2009 Sprawny 3 CT12345 Niemcy 5 Przód Diesel 110 2.0 Manualna
+Renault Clio Bialy 69000 2017 Sprawny 1 GK12345 Polska 6 Przód Diesel 90 1.5 Manualna
